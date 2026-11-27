@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.js"
   },
-  "author": "Your Name",
+  "author": "Janavi",
   "license": "ISC",
   "dependencies": {
     "express": "^5.1.0"

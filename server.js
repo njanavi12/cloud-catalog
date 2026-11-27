@@ -1,11 +1,18 @@
+
 const express = require('express');
+const path = require('path');
 
 const app = express();
 
 const PORT = process.env.PORT || 8080;
 
-// Serve frontend files
-app.use(express.static('public'));
+// Serve frontend files locally
+app.use(express.static(path.join(__dirname, 'public')));
+
+// Homepage
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
 
 // API 1 - Cloud Services
 app.get('/api/services', (req, res) => {
@@ -38,7 +45,6 @@ app.get('/api/services', (req, res) => {
     ];
 
     res.json(services);
-
 });
 
 // API 2 - System Status
@@ -46,15 +52,19 @@ app.get('/api/status', (req, res) => {
 
     const status = {
         status: "Operational",
-        developer: "Your Name",
+        developer: "Janavi",
         environment: "Cloud PaaS"
     };
 
     res.json(status);
-
 });
 
-// Start server
-app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
-});
+// Start local server
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Server running at http://localhost:${PORT}`);
+    });
+}
+
+// Export Express application for Vercel
+module.exports = app;
