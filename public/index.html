@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enterprise Cloud Service Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef3f9;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #12345a;
+            color: white;
+            padding: 35px;
+        }
+
+        main {
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            width: 65%;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #cccccc;
+        }
+
+        h2 {
+            color: #12345a;
+        }
+
+        button {
+            background: #1769aa;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            margin: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0d416e;
+        }
+
+        footer {
+            background: #12345a;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Enterprise Cloud Service Catalog</h1>
+        <h3>Your Name</h3>
+        <h3>Roll Number: Your Roll Number</h3>
+    </header>
+
+    <main>
+
+        <h2>Welcome to Our Cloud Service Catalog</h2>
+
+        <p>
+            Explore cloud services and check the current
+            system health through our APIs.
+        </p>
+
+        <button onclick="window.location.href='/api/services'">
+            View Cloud Services
+        </button>
+
+        <button onclick="window.location.href='/api/status'">
+            Check System Status
+        </button>
+
+    </main>
+
+    <footer>
+        <p>Enterprise Cloud Service Catalog</p>
+    </footer>
+
+</body>
+</html>
